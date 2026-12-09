@@ -92,14 +92,14 @@ Wszystko po kolei, z opisem klawiszy, jest w **[wiki](../../wiki)**:
 
 | Strona | O czym |
 |---|---|
-| [Ekran główny](../../wiki/Ekran-glowny) | VFO A/B, kanały, S-metr, wpisywanie częstotliwości |
+| [Ekran główny](../../wiki/Ekran-g%C5%82%C3%B3wny) | VFO A/B, kanały, S-metr, wpisywanie częstotliwości |
 | [Klawisze](../../wiki/Klawisze) | co robi każdy przycisk |
 | [Szybkie menu](../../wiki/Szybkie-menu) | wszystkie kafelki |
 | [Skaner](../../wiki/Skaner) | zakresy, kategorie, worki, ignorowane |
 | [DMR](../../wiki/DMR) | rozmowy, kontakty, status, szyfrowanie |
-| [Wiadomości](../../wiki/Wiadomosci) | SMS DMR |
+| [Wiadomości](../../wiki/Wiadomo%C5%9Bci) | SMS DMR |
 | [Ostatnio](../../wiki/Ostatnio) | historia odbioru |
-| [Dźwięk i odbiór](../../wiki/Dzwiek-i-odbior) | blokada szumów, CTCSS, redukcja szumu, AM, radio FM |
+| [Dźwięk i odbiór](../../wiki/D%C5%BAwi%C4%99k-i-odbi%C3%B3r) | blokada szumów, CTCSS, redukcja szumu, AM, radio FM |
 | [Ustawienia](../../wiki/Ustawienia) | wyświetlacz, DMR, FM, blokady |
 
 ## Sprzęt
